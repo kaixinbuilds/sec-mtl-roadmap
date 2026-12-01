@@ -5,6 +5,15 @@ Updated November 3, 2026 by HOD/MTL Mdm Chun Kai Xin
 Repo: `kaixinbuilds/mtl-skills-roadmap`. Live page: https://kaixinbuilds.github.io/mtl-skills-roadmap/
 One page, no build step: `index.html` (single-file app: CSS, the embedded `const DATA={...}` JSON and the JS views). Open it in a browser.
 
+## Vocab tab (1 Dec 2026)
+
+- New top-level nav group **Vocab** with one tab (`vocab`, `vVocab()`, data in `const VOCAB` in `index.html`). It links the three vocab catalogue sites, each in its own kaixinbuilds repo and built on the structure of the CL unit's Vocab Summit (course > year > unit > section > word):
+  - CL 词汇总览 `kaixinbuilds/cl-cihui`, from Vocab Summit's word lists plus 2027 SOW terms (3,741 words).
+  - ML Lumbung Kata `kaixinbuilds/ml-kosa-kata`, from the JATi Panduan Guru boxes (2,696 entries).
+  - TL சொற்களஞ்சியம் `kaixinbuilds/tl-sorkalanjiyam`, from the syllabus idiom and word-pair lists, the CPDD guides and the PLT verbs (609 items, with a stocktake).
+- Each site has an original-and-English table. ML English and 279 TL English glosses are machine-translated drafts: NEEDS language-team check.
+- Counts in `VOCAB` are typed in; update them if a catalogue is rebuilt. The tab's text is not in the `tools/uimt` dictionaries yet, so Original mode shows it in English.
+
 ## G1 online posts and the 2027 exam booklets (16 Nov 2026)
 
 - **Learn across languages** has a new group, Writing and exam preparation, with two items from the 2026 BVSS G1 papers (not the CPDD guides): ML's ASiBiDiBaM answer frame (to CL and TL), and TL's Sec 1 to 4 ladder for G1 online posts (Sec 1 feelings, Sec 2 routines and home and school life, Sec 3 and 4 answers in the context of the question; to CL and ML). The 2027 G1 exam preparation booklets in OneDrive use the ladder as their Part A chapters.
